@@ -45,11 +45,11 @@ Powered by modern web tech and automation.
 <a href="https://inlinr.com/u/7IBO">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://inlinr.com/u/7IBO/readme.svg?theme=dark">
-    <img alt="@7IBO on inlinr: 181h 36m of coding, last 30 days, 100% with an AI assistant, mostly Markdown" src="https://inlinr.com/u/7IBO/readme.svg?theme=light">
+    <img alt="@7IBO on inlinr: 179h 45m of coding, last 30 days, 100% with an AI assistant, mostly Markdown" src="https://inlinr.com/u/7IBO/readme.svg?theme=light">
   </picture>
 </a>
 
-**6h 29m** a day on average · best day **21h 31m** (28 Nov) · **28** active days · **2**-day streak
+**6h 25m** a day on average · best day **21h 31m** (28 Nov) · **28** active days · **3**-day streak
 
 **Mostly with Claude Code** · 100%
 
@@ -58,11 +58,11 @@ Powered by modern web tech and automation.
 ```text
 Monday     10h 27m   ━                  6%
 Tuesday     27h 2m   ━━                15%
-Wednesday  22h 35m   ━━                12%
+Wednesday  22h 35m   ━━                13%
 Thursday   24h 51m   ━━                14%
 Friday      26h 1m   ━━                14%
-Saturday   40h 43m   ━━━               22%
-Sunday     29h 55m   ━━                16%
+Saturday   38h 15m   ━━━               21%
+Sunday     30h 31m   ━━━               17%
 ```
 
 <sub>Tracked with [inlinr](https://inlinr.com/u/7IBO)</sub>
