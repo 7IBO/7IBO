@@ -1,43 +1,23 @@
-# 👋 Hey, I’m Thibault (7IBO)
+# Thibault Fayard
 
-💻 Fullstack web developer specializing in **Next.js, React &amp; TypeScript**  
-🚀 I love turning ideas into fast, modern, and scalable web apps  
-🧩 Currently building [inlinr.com](https://inlinr.com)
+Full-stack developer with 6 years of experience: TypeScript, React, Next.js,
+Node.js, PostgreSQL. Based in France, in Lyon or remote.
 
-## 🧠 About me
+Open to a permanent position or freelance work.
 
-💼 Working as a freelance web developer (micro-enterprise, VAT registered)  
-🌱 Always exploring AI integrations, structured data, and dynamic SEO for modern web apps
+## What I build
 
-## 🚀 Featured Projects
+I design, develop and host these on my own.
 
-### 🧩 Inlinr Puzzle (in development)
+- **[emblem.run](https://emblem.run)**: portfolio, résumé and blog for developers, kept up to date in one place.
+- **[inlinr](https://inlinr.com)**: time tracking from the editor to the invoice, with the share of code written by AI.
+- **[Koleko](https://koleko.app)**: video game achievements from every platform, grouped by game.
+- **[igdb-kit](https://igdb-kit.7ibo.dev)**: a fully typed IGDB API client for Node.js and Bun. Open source.
+- **[Twitch Retro](https://twitchretro.7ibo.dev)**: your whole Twitch history from your data export, computed in the browser. Open source.
 
-A community app for puzzle lovers — add, rate, and organize your collection.  
-Tech stack: Next.js, MongoDB, shadcn/ui, TypeScript  
-Features: user profiles, collections, brands, reviews, beta testing in progress.
+## Contact
 
-### 🏴‍☠️ One Piece Database
-
-A complete and multilingual database about the One Piece universe — characters, crews, fruits, locations, and more.  
-JSON-based structured data, evolving information, and translation-ready design.  
-Tech: Next.js, TypeScript, MongoDB.
-
-### 🧠 Dependafeed
-
-Track package versions and compatibility across your projects.  
-Keep a “read state” to resume from where you left off in package updates.  
-Powered by modern web tech and automation.
-
-## 📫 Get in touch
-
-🌐 [Portfolio](https://fayardthibault.fr)
-
-💼 [Malt](https://malt.fr/profile/thibaultfayard)
-
-🔗 [LinkedIn](https://linkedin.com/in/thibaultfayard)
-
-✉️ [thibaultfayard.pro@gmail.com](mailto:thibaultfayard.pro@gmail.com)
+[Portfolio](https://thibault.emblem.run) · [LinkedIn](https://linkedin.com/in/thibaultfayard) · [Malt](https://malt.fr/profile/thibaultfayard)
 
 <!--START_SECTION:inlinr-->
 ## 📊 Coding stats
